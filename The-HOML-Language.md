@@ -1,17 +1,28 @@
-HOML stands for Hyper Object Markup Language.
+HOML stands for Hyper Object Notation Language.
 
-It is inspired by the HTML standard from the WWW.
+It is inspired by the HTML standard from the WWW, but mixes JSON and CSS standards in order to better fit the new WWN paradigm. 
 
 Here you can find examples, documentation and proposals for this nascent standard.
 
 Below you find the first version and comparison of the already Web standards and the new proposed Nexus standards.
 
-`<space></space> == <html></html>`<br>
+* `space`<br>
 The space container represents a set space within the WWN standards. It is where all objects from a given space are created and live.
 
-`<obj></obj> == <div></div>`<br>
+* `obj`<br>
 The object container is one of the main containers of WWN, it describes what structure a object has and what is encapsulates.
 
+* * Some parameter can be added to the object in order to add extra details of such object, as such:<br>
+`obj = { src="" }`<br>
+The source parameter points towards a object file on disk that should be loaded and used as a base for the creation of the object.<br>
+`obj = { color="" }`<br>
+The color parameter defines the color used in the main color parameter of the SHADE being used by the object.<br>
+`obj = { texture="" }`<br>
+The texture parameter defines the texture used in the main texture parameter of the SHADE being used by the object.<br>
+`obj = { shade="" }`<br>
+The shade parameter points to the SHADE file in disk that will be used to render the object.<br>
+`obj = { textures = [...] }`<br>
+The textures parameter points to a list of texture files on disk that will be loaded in the SHADE material of the object.<br>
 
 
 Simple HTML reference document:
