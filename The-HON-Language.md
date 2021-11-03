@@ -9,6 +9,9 @@ Below you find the first version and comparison of the already Web standards and
 * `space = {}`<br>
 The space container represents a set space within the WWN standards. It is where all objects from a given space are created and live.
 
+* * `space = { camera = {} }`<br>
+The camera parameter receives a camera object to define camera settings for the current space.
+
 * `obj = {}`<br>
 The object container is one of the main containers of WWN, it describes what structure a object has and what is encapsulates.
 
@@ -38,17 +41,3 @@ The world position parameter defines the WORLD/GLOBAL position of the object in 
 
 * `texture = {"SHADE-field","Path"}`<br>
 The texture object define a SHADE field and a path on disk to load the texture in the defined SHADE field of a object.<br>
-
-Simple HTML reference document:
-<!DOCTYPE html>
-<html>
-<head>
-<title>Page Title</title>
-</head>
-<body>
-
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
-
-</body>
-</html>
