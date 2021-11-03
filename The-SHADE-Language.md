@@ -1,4 +1,4 @@
-SHADE does not stands for anything.
+SHADE stands for Safe and Highly Adaptable Draw Environment.
 
 SHADE is the WWM equivalent for the WWW CSS.
 
