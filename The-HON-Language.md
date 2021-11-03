@@ -41,3 +41,8 @@ The world position parameter defines the WORLD/GLOBAL position of the object in 
 
 * `texture = {"SHADE-field","Path"}`<br>
 The texture object define a SHADE field and a path on disk to load the texture in the defined SHADE field of a object.<br>
+
+* `camera = {}`<br>
+The camera object defines the virtual camera settings in the current space.
+* * The camera have the following parameters:<br>
+TBD
