@@ -1,4 +1,4 @@
-VERSE does not stand for anything.
+VERSE stands for Virtually Executable and Readable Script Environment.
 
 VERSE is the WWM equivalent for the WWW JavaScript.
 
