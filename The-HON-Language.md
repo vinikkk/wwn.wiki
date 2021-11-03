@@ -23,7 +23,10 @@ The texture parameter defines the texture used in the main texture parameter of 
 The shade parameter points to the SHADE file in disk that will be used to render the object.<br>
 `obj = { textures = [...] }`<br>
 The textures parameter points to a list of texture files on disk that will be loaded in the SHADE material of the object.<br>
-
+`obj = { pos = [1,2,3] }`<br>
+The position parameter defines the LOCAL position of the object in relation to its parent, that could be another object.<br>
+`obj = { wpos = [1,2,3] }`<br>
+The world position parameter defines the WORLD/GLOBAL position of the object in relation to the space it lives in.<br>
 
 Simple HTML reference document:
 <!DOCTYPE html>
