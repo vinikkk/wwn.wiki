@@ -1,4 +1,4 @@
-HOML stands for Hyper Object Notation.
+HON stands for Hyper Object Notation.
 
 It is inspired by the HTML standard from the WWW, but mixes JSON and CSS standards in order to better fit the new WWN paradigm. 
 
