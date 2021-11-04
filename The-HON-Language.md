@@ -30,8 +30,8 @@ The color parameter defines the color used in the main color parameter of the SH
 The texture parameter defines the texture used in the main texture parameter of the SHADE being used by the object.<br>
 `obj: { shade: "" }`<br>
 The shade parameter points to the SHADE file in disk that will be used to render the object.<br>
-`obj: { verse: "" }`<br>
-The verse parameter points to the VERSE file in disk that will be used to run logic on the object or its childs.<br>
+`obj: { logic: "" }`<br>
+The logic parameter points to the HOL file in disk that will be used to run logic on the object or its childs.<br>
 `obj: { textures: [...] }`<br>
 The textures parameter points to a list of texture objects that point to files on disk that will be loaded in the SHADE material of the object.<br>
 `obj: { pos: [1,2,3] }`<br>
