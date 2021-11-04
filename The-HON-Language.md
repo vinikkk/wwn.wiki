@@ -1,6 +1,6 @@
 HON stands for Hyper Object Notation.
 
-It is inspired by the HTML standard from the WWW, but mixes JSON and CSS standards in order to better fit the new WWN paradigm. 
+It is inspired by the HTML standard from the WWW, but uses JSON standard in order to better fit the new WWN paradigm. 
 
 Here you can find examples, documentation and proposals for this nascent standard.
 
