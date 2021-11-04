@@ -6,43 +6,43 @@ Here you can find examples, documentation and proposals for this nascent standar
 
 Below you find the first version and comparison of the already Web standards and the new proposed Nexus standards.
 
-* `space = {}`<br>
+* `space: {}`<br>
 The space container represents a set space within the WWN standards. It is where all objects from a given space are created and live.
 
-* * `space = { camera = {} }`<br>
+* * `space: { camera: {} }`<br>
 The camera parameter receives a camera object to define camera settings for the current space.
 
-* `obj = {}`<br>
+* `obj: {}`<br>
 The object container is one of the main containers of WWN, it describes what structure a object has and what is encapsulates.
 
 * * Some parameter can be added to the object in order to add extra details of such object, as such:<br>
-`obj = { src="" }`<br>
+`obj: { src: "" }`<br>
 The source parameter points towards a object file on disk that should be loaded and used as a base for the creation of the object.<br>
-`obj = { id="" }`<br>
+`obj: { id: "" }`<br>
 The id parameter enables SHADE and VERSE scripts to find this object and work with it.<br>
-`obj = { mesh="" }`<br>
+`obj: { mesh: "" }`<br>
 The mesh parameter points towards a mesh file on disk that should be loaded and set as a mesh component to the object.<br>
-`obj = { text="" }`<br>
+`obj: { text: "" }`<br>
 The text parameter creates a 3D text component and adds the given value to it.<br>
-`obj = { color="" }`<br>
+`obj: { color: "" }`<br>
 The color parameter defines the color used in the main color parameter of the SHADE being used by the object.<br>
-`obj = { texture="" }`<br>
+`obj: { texture: "" }`<br>
 The texture parameter defines the texture used in the main texture parameter of the SHADE being used by the object.<br>
-`obj = { shade="" }`<br>
+`obj: { shade: "" }`<br>
 The shade parameter points to the SHADE file in disk that will be used to render the object.<br>
-`obj = { verse="" }`<br>
+`obj: { verse:"" }`<br>
 The verse parameter points to the VERSE file in disk that will be used to run logic on the object or its childs.<br>
-`obj = { textures = [...] }`<br>
+`obj: { textures: [...] }`<br>
 The textures parameter points to a list of texture objects that point to files on disk that will be loaded in the SHADE material of the object.<br>
-`obj = { pos = [1,2,3] }`<br>
+`obj: { pos: [1,2,3] }`<br>
 The position parameter defines the LOCAL position of the object in relation to its parent, that could be another object.<br>
-`obj = { wpos = [1,2,3] }`<br>
+`obj: { wpos: [1,2,3] }`<br>
 The world position parameter defines the WORLD/GLOBAL position of the object in relation to the space it lives in.<br>
 
-* `texture = {"SHADE-field","Path"}`<br>
+* `texture: {"SHADE-field","Path"}`<br>
 The texture object define a SHADE field and a path on disk to load the texture in the defined SHADE field of a object.<br>
 
-* `camera = {}`<br>
+* `camera: {}`<br>
 The camera object defines the virtual camera settings in the current space.
 * * The camera have the following parameters:<br>
 TBD
