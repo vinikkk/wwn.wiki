@@ -34,10 +34,11 @@ The shade parameter points to the SHADE file in disk that will be used to render
 The logic parameter points to the HOL file in disk that will be used to run logic on the object or its childs.<br>
 `"obj": { "textures": [...] }`<br>
 The textures parameter points to a list of texture objects that point to files on disk that will be loaded in the SHADE material of the object.<br>
-`"obj": { "pos": ["1","2","3"] }`<br>
+`"obj": { "pos": ["x","y","z"] }`<br>
 The position parameter defines the LOCAL position of the object in relation to its parent, that could be another object.<br>
-`"obj": { wpos: ["1","2","3"] }`<br>
+`"obj": { "wpos": ["x","y","z"] }`<br>
 The world position parameter defines the WORLD/GLOBAL position of the object in relation to the space it lives in.<br>
+`"obj": { "rot": ["x","y","z"] }`
 
 * `"texture": ["SHADE-field","Path"]`<br>
 The texture object define a SHADE field and a path on disk to load the texture in the defined SHADE field of a object.<br>
