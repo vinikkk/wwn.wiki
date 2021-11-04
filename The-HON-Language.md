@@ -19,7 +19,7 @@ The object container is one of the main containers of WWN, it describes what str
 `obj: { src: "" }`<br>
 The source parameter points towards a object file on disk that should be loaded and used as a base for the creation of the object.<br>
 `obj: { id: "" }`<br>
-The id parameter enables SHADE and VERSE scripts to find this object and work with it.<br>
+The id parameter enables SHADE and HOL scripts to find this object and work with it.<br>
 `obj: { mesh: "" }`<br>
 The mesh parameter points towards a mesh file on disk that should be loaded and set as a mesh component to the object.<br>
 `obj: { text: "" }`<br>
