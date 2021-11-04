@@ -6,19 +6,19 @@ Here you can find examples, documentation and proposals for this nascent standar
 
 Below you find the first version and comparison of the already Web standards and the new proposed Nexus standards.
 
-* `space: {}`<br>
+* `"space": {}`<br>
 The space container represents a set space within the WWN standards. It is where all objects from a given space are created and live.
 
-* * `space: { camera: {} }`<br>
+* * `"space": { "camera": {} }`<br>
 The camera parameter receives a camera object to define camera settings for the current space.
 
-* `obj: {}`<br>
+* `"obj": {}`<br>
 The object container is one of the main containers of WWN, it describes what structure a object has and what is encapsulates.
 
 * * Some parameter can be added to the object in order to add extra details of such object, as such:<br>
-`obj: { src: "" }`<br>
+`"obj": { "src": "" }`<br>
 The source parameter points towards a object file on disk that should be loaded and used as a base for the creation of the object.<br>
-`obj: { id: "" }`<br>
+`"obj": { "id": "" }`<br>
 The id parameter enables SHADE and HOL scripts to find this object and work with it.<br>
 `obj: { mesh: "" }`<br>
 The mesh parameter points towards a mesh file on disk that should be loaded and set as a mesh component to the object.<br>
