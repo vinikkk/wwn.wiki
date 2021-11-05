@@ -11,7 +11,7 @@ The space container represents a set space within the WWN standards. It is where
 
 * * `"space": { "camera": {} }`<br>
 The camera parameter receives a camera object to define camera settings for the current space.
-* * `"space": { "sun": {} }`<br>
+* * `"space": { "directional": {} }`<br>
 The sun parameter receives a sun object to define the sun settings.
 
 * `"obj": {}`<br>
