@@ -65,3 +65,7 @@ The type parameter define the type of light used in this particular light object
 The color parameter define the colors of the light.<br>
 `"light": { "intensity": 1 }`<br>
 The intensity parameter define the light intensity.<br>
+
+* `"particle": {}`<br>
+The particle object defines a particle system.<br>
+* * The particle object have the following parameters:<br>
