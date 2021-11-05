@@ -13,8 +13,21 @@ The HOL Script Language is highly based on C# so most of the language patterns a
 If you find any key patterns or data type missing, please send us a message, thanks for the collaboration.
 ***
 
+`space`<br>
+The space variable identifies the current space that the object is child of. Use it to get the parent space.
+* `space.camera`<br>
+The camera variable can be used to access the camera. Is important to mention that there is only one camera object in the space. (TODO: Virtual Cameras)
+
 `this`<br>
 The this variable identifies the current object that has the HOL script attached into it.<br>
+* `this.name (G/S)`<br>
+Return the name variable of the object, if not set in the HON file it will return null.<br>
+`this.id (G/S)`<br>
+Return the id variable of the object, if not set in the HON file it will return null.<br>
+`this.mesh (G)`<br>
+Return the mesh data of the object, if not set in HON file it will return null.<br>
+`this.text (G/S)`<br>
+Return the text of a object that has a text object, if not it will return null.<br>
 
 
 
