@@ -41,7 +41,10 @@ The world position parameter defines the WORLD/GLOBAL position of the object in 
 `"obj": { "rot": ["x","y","z"] }`<br>
 The rotation parameter defines the rotation of the object.<br>
 `"obj": { "scale": ["x","y","z"] }`<br>
-The scale parameter defines the scale of the object.<br>
+The scale parameter defines the local scale of the object.<br>
+`"obj": { "childs": [...] }`<br>
+The childs parameter defines a list of child objects that will be created inside of the object that owns the list.<br>
+
 
 * `"texture": ["SHADE-field","Path"]`<br>
 The texture object define a SHADE field and a path on disk to load the texture in the defined SHADE field of a object.<br>
