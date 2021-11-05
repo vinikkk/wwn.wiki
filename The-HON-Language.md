@@ -64,5 +64,9 @@ TBD
 * `"light": {}`<br>
 The light object defines the light settings.<br>
 * * The light object have the following parameters:<br>
-`"light": { "type": "sun" }`<br>
-The type parameter define the type of light used in this particular light object. The types are: Directional, Point, Spot and Area.
+`"light": { "type": "directional" }`<br>
+The type parameter define the type of light used in this particular light object. The types are: Directional, Point, Spot and Area.<br>
+`"light": { "color": ["x","y","z"] }`<br>
+The color parameter define the colors of the light.<br>
+`"light": { "intensity": 1 }`<br>
+The intensity parameter define the light intensity.<br>
