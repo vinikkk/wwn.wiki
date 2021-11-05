@@ -11,6 +11,8 @@ The space container represents a set space within the WWN standards. It is where
 
 * * `"space": { "camera": {} }`<br>
 The camera parameter receives a camera object to define camera settings for the current space.
+* * `"space": { "sun": {} }`<br>
+The sun parameter receives a sun object to define the sun settings.
 
 * `"obj": {}`<br>
 The object container is one of the main containers of WWN, it describes what structure a object has and what is encapsulates.
@@ -50,6 +52,17 @@ The childs parameter defines a list of child objects that will be created inside
 The texture object define a SHADE field and a path on disk to load the texture in the defined SHADE field of a object.<br>
 
 * `"camera": {}`<br>
-The camera object defines the virtual camera settings in the current space.
-* * The camera have the following parameters:<br>
+The camera object defines the virtual camera settings in the current space.<br>
+* * The camera object have the following parameters:<br>
 TBD
+
+* `"sun": {}`<br>
+The sun object defines the sun settings in the current space.<br>
+* * The sun object have the following parameters:<br>
+TBD
+
+* `"light": {}`<br>
+The light object defines the light settings.<br>
+* * The light object have the following parameters:<br>
+`"light": { "type": "sun" }`<br>
+The type parameter define the type of light used in this particular light object. The types are: Directional, Point, Spot and Area.
