@@ -9,8 +9,7 @@ Interestingly enough, I can see new browsers being born every day in the future 
 For any given browser to use the WWN standards it will need a few fundamental blocks, those are:
 * A 3D Engine
 It is necessary since all the spaces will be expected to be 3D, altho they may be 2D the underlaying engine will be 3D.
-* Parsers
-Parsers will get the standards defined by the WWN and translate those to the browser engine. There are 4 main parsers that are necessary at the moment:
+* Parsers will get the standards defined by the WWN and translate those to the browser engine. There are 4 main parsers that are necessary at the moment:
 * * HON Parser
 Hyper Object Notation is the structural description of a space, it defines where the objects are, what logic they run, their visuals, etc.
 * * HOL Script Parser
