@@ -18,6 +18,8 @@ The sun parameter receives a light object to define the sun settings, it is expe
 The object container is one of the main containers of WWN, it describes what structure a object has and what is encapsulates.
 
 * * Some parameter can be added to the object in order to add extra details of such object, as such:<br>
+`"obj": { "name": "" }`<br>
+The name parameter access the name variable of a object.<br>
 `"obj": { "src": "" }`<br>
 The source parameter points towards a object file on disk that should be loaded and used as a base for the creation of the object.<br>
 `"obj": { "id": "" }`<br>
