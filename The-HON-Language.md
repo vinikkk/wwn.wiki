@@ -11,8 +11,8 @@ The space container represents a set space within the WWN standards. It is where
 
 * * `"space": { "camera": {} }`<br>
 The camera parameter receives a camera object to define camera settings for the current space.
-* * `"space": { "directional": {} }`<br>
-The sun parameter receives a sun object to define the sun settings.
+* * `"space": { "sun": {} }`<br>
+The sun parameter receives a light object to define the sun settings, it is expected to be a directional type of light.
 
 * `"obj": {}`<br>
 The object container is one of the main containers of WWN, it describes what structure a object has and what is encapsulates.
@@ -54,11 +54,6 @@ The texture object define a SHADE field and a path on disk to load the texture i
 * `"camera": {}`<br>
 The camera object defines the virtual camera settings in the current space.<br>
 * * The camera object have the following parameters:<br>
-TBD
-
-* `"sun": {}`<br>
-The sun object defines the sun settings in the current space.<br>
-* * The sun object have the following parameters:<br>
 TBD
 
 * `"light": {}`<br>
