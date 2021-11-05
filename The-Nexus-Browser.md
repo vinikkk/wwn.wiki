@@ -16,3 +16,5 @@ Hyper Object Notation is the structural description of a space, it defines where
 Hyper Object Logic scripts are very similar to C#, but are loadable at runtime and can drive the objects defined in the HON structure.
 * * SHADE Parser
 SHADE is a high level abstraction of shader language, at the moment it is not being developed since it requires either a custom engine or a workaround.
+* A Executable<br>
+The executable can be any platform, even web, the goal is to make a executable the receives and loads WWN standardized data.
