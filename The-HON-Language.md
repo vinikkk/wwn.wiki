@@ -1,6 +1,9 @@
 HON stands for Hyper Object Notation.
 
-It is inspired by the HTML standard from the WWW, based on the JSON standard but simplified in order to better fit the new WWN paradigm. 
+Why not use a existing standard like JSON or YAML?
+Altho we are familiar with these standards we believe that the Nexus should very accessible by anyone that want to join, YAML is great but very complex to fully understand, while JSON is simpler and there are very powerful parsers, we believe that there are a bit of bureocracy that can be abstracted by a simpler version of it, so HON is heavily based on JSON but not the same.
+
+It is inspired by the HTML standard function in the WWW, based on the JSON standard but simplified in order to better fit the new WWN paradigm.
 
 Here you can find examples, documentation and proposals for this nascent standard.
 
