@@ -8,7 +8,7 @@ Acting like the main bridge between visualization and interaction.
 
 The first version of HOL probably will be slow, but it will get better over time.
 
-DISCLAIMER: A first draft version of the HOL scripting language was started but it will require a great deal of effort in order to get good enough to be actually usable that I (Vinie) decided to postpone it until the HON standard is in a more complete state.
+DISCLAIMER: A first draft version of the HOL scripting language was started but it will require a great deal of effort in order to get good enough to be actually usable, so I (Vinie) decided to postpone it until the HON standard is in a more complete state.
 
 If you have interest and knowledge for creating the HOL scripting standard and want to join the project development please do reach out!
 
