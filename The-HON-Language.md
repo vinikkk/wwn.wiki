@@ -43,7 +43,9 @@ WWN only supports glTF binary files at the moment, so the extension '.glb' is ex
 `text "This is the text"`<br>
 The text parameter creates a 3D text component and adds the given value to it.<br>
 `color 255,127,63`<br>
-The color parameter defines the color used in the main color (R,G,B) parameter of the SHADE being used by the object.<br>
+The color parameter defines the color used in the main color (R,G,B) parameter of the SHADE being used by the object.<be>
+`style The/Style/Path/StyleName` or `style wood`<br>
+The style parameter defines which material style will be loaded into the object, it can be a default style or a custom one.<br>
 `texture color The/Texture/Path/ColorTextureName depth The/Texture/Path/DepthTextureName`<br>
 The texture parameter defines the textures used in the main texture parameter of the SHADE being used by the object.<br>
 The expected parameters for texture are:<br>
