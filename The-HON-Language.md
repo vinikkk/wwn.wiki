@@ -14,7 +14,7 @@ Below you find the first version and comparison of the already Web standards and
 The space container represents a set space within the WWN standards. It is where all objects from a given space are created and live.
 
 ## Space Slicing and Loading
-It is known that the WWN standards will evolve and demand more performance over time. To prepare for that, the WWN Standard defines a simple but efficient approach towards data streaming into the level.
+It is known that the WWN standards will evolve and demand more performance over time. To prepare for that, the WWN Standard defines a simple but efficient approach towards data streaming into the space.
 
 The parsing process is split into a few steps in order to ensure optimal data processing.
 1. Positional Slicing
