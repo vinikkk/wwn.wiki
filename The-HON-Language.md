@@ -34,9 +34,9 @@ The color parameter defines the color used in the main color (R,G,B) parameter o
 `texture color The/Texture/Path/ColorTextureName depth The/Texture/Path/DepthTextureName`<br>
 The texture parameter defines the textures used in the main texture parameter of the SHADE being used by the object.<br>
 The expected parameters for texture are:<br>
-`color The/Texture/Path/TextureName`: Defines what texture will be loaded in the Albedo (RGB) + Opacity (A) slot of the material.<br>
-`depth The/Texture/Path/TextureName`: Defines what texture will be loaded in the Normal (RGB) + Height (A) slot of the material.<br>
-`feel The/Texture/Path/TextureName`: Defines what texture will be loaded in the Roughness (R) + Metallic (G) + Ambient Occlusion (B) + Emissive Mask (A) slot of the material.<br>
+`color The/Texture/Path/TextureName`: Defines the texture to load in the Albedo (RGB) + Opacity (A) slot of the material.<br>
+`depth The/Texture/Path/TextureName`: Defines the texture to load in the Normal (RGB) + Height (A) slot of the material.<br>
+`feel The/Texture/Path/TextureName`: Defines the texture to load in the Roughness (R) + Metallic (G) + Ambient Occlusion (B) + Emissive Mask (A) slot of the material.<br>
 `logic Logic/Script/Path/LogicScriptName`<br>
 The logic parameter points to the HOL file in disk that will be used to run logic on the object or its children. The '.hol' extension is inferred.<br>
 `pos x,y,z`<br>
