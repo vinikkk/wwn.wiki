@@ -9,11 +9,11 @@ Here you can find examples, documentation and proposals for this nascent standar
 
 Below you find the first version and comparison of the already Web standards and the new proposed Nexus standards.
 
-# The Space Container
+# Space Container
 * `space`<br>
 The space container represents a set space within the WWN standards. It is where all objects from a given space are created and live.
 
-# The Object Container
+# Object Container
 * `obj {}`<br>
 The object container is one of the main containers of WWN, it describes what structure an object has and what it encapsulates.
 
@@ -48,13 +48,13 @@ The rotation parameter defines the LOCAL rotation of the object.<br>
 `scale x,y,z`<br>
 The scale parameter defines the LOCAL scale of the object.<be>
 
-## The Camera Object
+## Camera Object Type
 * `camera {}`<br>
 The camera object is a special type of object that defines the virtual camera settings in the current space.<br>
 * * The camera object has the following parameters:<br>
 TBD
 
-## The Light Object
+## Light Object Type
 * `light {}`<br>
 The light object is a special type of object that defines the light settings of a light object.<br>
 * * The light object have the following parameters:<br>
@@ -65,7 +65,7 @@ The color parameter define the colors of the light.<br>
 `intensity 1`<br>
 The intensity parameter define the light intensity.<be>
 
-## The Particle Object
+## Particle Object Type
 * `"particle": {}`<br>
 The particle object defines a particle system.<br>
 * * The particle object have the following parameters:<br>
