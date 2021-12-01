@@ -14,17 +14,17 @@ Below you find the first version and comparison of the already Web standards and
 The space container represents a set space within the WWN standards. It is where all objects from a given space are created and live.
 
 ## Space Slicing and Loading
-It is known that the WWN standards will evolve and demand more performance over time. To prepare for that, the WWN Standard defines a simple but efficient approach towards data streaming into the space.
+It is known that the WWN standards will evolve and demand more performance over time. To prepare for that, the WWN Standard defines a simple but efficient approach towards data streaming into the space.<br>
 
-The parsing process is split into a few steps in order to ensure optimal data processing.
-1. Positional Slicing
-It will run over the HON file and set up a dictionary using the rounded position of the object as a key, and a list of pseudo-object as values.
-2. Avatar Localized Loading
-Once the Avatar position is known, it is used as an index to load each world slice over time in a position-centric manner.
-3. Distance Based LOD Streaming
-In conjunction with the previous point, this will define what level of detail should be downloaded first based on the position of the avatar, this will ensure that a minimal amount of data is transferred and the game loads faster at the first time.
+The parsing process is split into a few steps in order to ensure optimal data processing.<br>
+1. Positional Slicing<br>
+It will run over the HON file and set up a dictionary using the rounded position of the object as a key, and a list of pseudo-object as values.<br>
+2. Avatar Localized Loading<br>
+Once the Avatar position is known, it is used as an index to load each world slice over time in a position-centric manner.<br>
+3. Distance Based LOD Streaming<br>
+In conjunction with the previous point, this will define what level of detail should be downloaded first based on the position of the avatar, this will ensure that a minimal amount of data is transferred and the game loads faster at the first time.<br>
 
-It is important to remember that this system will have this behaviour even if the project only contains the main assets to be downloaded, the LOD version of the assets is an optional step towards a smoother experience for the final user.
+It is important to remember that this system will have this behaviour even if the project only contains the main assets to be downloaded, the LOD version of the assets is an optional step towards a smoother experience for the final user.<br>
 
 # Object Container
 * `obj {}`<br>
