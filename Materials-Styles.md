@@ -55,12 +55,7 @@ All the textures used in the default Material Styles are from the following open
 - - Carpet: carpet-01
 - - Leather: leather-01
 - Patterns
-- - Pattern 01: pattern-01
-- - Pattern 02: pattern-02
-- - Pattern 03: pattern-03
-- - Pattern 04: pattern-04
-- - Pattern 05: pattern-05
-- - Pattern 06: pattern-06
+- - Pattern 01 to 06: pattern-01 to pattern-06
 
 ## Special Material Style
 These materials are very specific and require their own set of parameters and shaders to work as intended.
