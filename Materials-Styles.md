@@ -28,17 +28,39 @@ Altho there are several other texture inputs that can be added, at present these
 
 If you would like to extend or discuss this in any way, please join our [Reddit](https://www.reddit.com/r/WWM/) and bring up the topic :)
 
-All the textures used in the default Material Styles are from the following open source libraries:
-[cgbookcase.com](https://www.cgbookcase.com/textures)
+All the textures used in the default Material Styles are from the following open source libraries:<br>
+[cgbookcase.com](https://www.cgbookcase.com/textures)<br>
 
 # Default Material Styles
+- Ground
+- - Dirt: dirt-01
+- - Grass: grass-01
+- - Sand: sand-01
+- - Paving Stone: paving-stone-01
 - Wood
-- Concrete
-- - concrete-wall
-- - polished-concrete
-- Grass
-- Sand
+- - Polished Wood: polished-wood-01
+- - Parquet Flooring: parquet-01
+- - Bark: bark-01
+- Stone
+- - Granite: granite-01
+- - Marble: marble-01
 - Rocks
+- - Rock: rock-01
+- - Mossy Rock: mossy-rock-01
+- Concrete
+- - Concrete Wall: concrete-wall-01
+- - Polished Concrete: polished-concrete-01
+- Fabric
+- - Cotton:: cotton-01
+- - Carpet: carpet-01
+- - Leather: leather-01
+- Patterns
+- - Pattern 01: pattern-01
+- - Pattern 02: pattern-02
+- - Pattern 03: pattern-03
+- - Pattern 04: pattern-04
+- - Pattern 05: pattern-05
+- - Pattern 06: pattern-06
 
 ## Special Material Style
 These materials are very specific and require their own set of parameters and shaders to work as intended.
