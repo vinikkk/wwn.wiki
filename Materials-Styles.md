@@ -1,4 +1,4 @@
-The WWN materials are a set of pre-curated textures and shaders that follow the WWN guidelines.
+The WWN materials are a set of pre-curated textures and shaders that follow the WWN guidelines and are available as default Material Styles.
 
 Custom materials are also supported by the standard through the creation of Custom Material Styles.
 
@@ -26,13 +26,21 @@ This texture grouping follows the CDF (Color, Depth, and Feel) pattern. A Substa
 
 Altho there are several other texture inputs that can be added, at present these are a very well-known cross-industry PBR standard.
 
-If you would like to extend or discuss this in anyway, please join our [Reddit](https://www.reddit.com/r/WWM/) and bring up the topic :)
+If you would like to extend or discuss this in any way, please join our [Reddit](https://www.reddit.com/r/WWM/) and bring up the topic :)
+
+All the textures used in the default Material Styles are from the following open source libraries:
+[cgbookcase.com](https://www.cgbookcase.com/textures)
 
 # Default Material Styles
 - Wood
-- Water
-- Cement
+- Concrete
+- - concrete-wall
+- - polished-concrete
 - Grass
 - Sand
 - Rocks
+
+## Special Material Style
+These materials are very specific and require their own set of parameters and shaders to work as intended.
+- Glass
 - Foliage
